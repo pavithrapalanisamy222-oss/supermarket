@@ -1,201 +1,36 @@
-# 🛒 SuperMart – Supermarket E-Commerce Platform
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A modern, responsive, full-stack supermarket e-commerce platform designed to provide customers with a seamless online grocery shopping experience. SuperMart allows customers to browse products, select their preferred supermarket, manage shopping carts, and place orders conveniently online.
+## Getting Started
 
-## 🚀 Project Overview
-
-SuperMart is built to demonstrate a complete online supermarket shopping experience with a premium user interface and a scalable backend architecture.
-
-The platform supports multiple supermarkets with centralized product pricing and inventory management, ensuring consistent product availability and pricing across all participating stores.
-
-## ✨ Key Features
-
-### 🏬 Supermarket Selection
-- Select a preferred supermarket.
-- View and switch between available supermarkets.
-- Dynamic homepage banners based on the selected supermarket.
-
-### 🛍️ Product Management
-- Browse products by categories and subcategories.
-- View product details, images, and pricing.
-- Display MRP, selling price, and discount information.
-- Centralized product and inventory management.
-
-### 🛒 Shopping Cart
-- Add and remove products.
-- Update product quantities.
-- View cart subtotal and delivery charges.
-- Persistent cart experience for authenticated customers.
-
-### 🔐 Authentication
-- Phone number-based OTP authentication.
-- Automatic account creation for new customers.
-- JWT-based authentication.
-- Persistent customer login sessions.
-
-### 📦 Checkout & Orders
-- Manage delivery addresses.
-- Secure checkout for authenticated customers.
-- Cash on Delivery (COD) payment support.
-- View order details and order history.
-- Track order status.
-
-## 🛠️ Technology Stack
-
-### Frontend
-- Next.js
-- React.js
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Lucide React
-
-### Backend
-- Python
-- Django
-- Django REST Framework
-- Django REST Framework Simple JWT
-
-### Database
-- MySQL
-
-### Development Tools
-- Git & GitHub
-- VS Code
-- Postman
-
-## 📁 Project Structure
-
-```text
-SuperMart/
-│
-├── frontend/
-│   ├── public/
-│   └── src/
-│       ├── app/
-│       ├── components/
-│       ├── context/
-│       ├── lib/
-│       └── types/
-│
-├── backend/
-│   ├── catalog/
-│   ├── customers/
-│   ├── supermarkets/
-│   ├── cart/
-│   ├── orders/
-│   ├── manage.py
-│   └── requirements.txt
-│
-└── README.md
-```
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the Repository
+First, run the development server:
 
 ```bash
-git clone <your-github-repository-url>
-cd SuperMart
-```
-
-### 2. Frontend Setup
-
-```bash
-cd frontend
-npm install
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Frontend runs at:
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```text
-http://localhost:3000
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-### 3. Backend Setup
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-Open another terminal:
+## Learn More
 
-```bash
-cd backend
-python -m venv .venv
-```
+To learn more about Next.js, take a look at the following resources:
 
-Activate the virtual environment.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-**Windows PowerShell:**
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-```powershell
-.venv\Scripts\Activate.ps1
-```
+## Deploy on Vercel
 
-Install dependencies:
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-```bash
-pip install -r requirements.txt
-```
-
-Configure your database and environment variables in the backend settings.
-
-Run migrations:
-
-```bash
-python manage.py makemigrations
-python manage.py migrate
-```
-
-Start the Django development server:
-
-```bash
-python manage.py runserver
-```
-
-Backend runs at:
-
-```text
-http://127.0.0.1:8000
-```
-
-## 🔗 API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/home/` | Homepage data |
-| GET | `/api/store-products/` | Store product listing |
-| GET | `/api/auth/profile/` | Customer profile |
-| POST | `/api/auth/send-otp/` | Send login OTP |
-| POST | `/api/auth/verify-otp/` | Verify OTP |
-| GET | `/api/cart/` | Retrieve shopping cart |
-| POST | `/api/cart/add/` | Add product to cart |
-| GET | `/api/auth/addresses/` | Retrieve customer addresses |
-| POST | `/api/orders/checkout/` | Place an order |
-| GET | `/api/orders/my-orders/` | Retrieve customer orders |
-
-## 🏗️ Core Architecture
-
-- **Multi-supermarket support:** Customers can choose their preferred supermarket.
-- **Centralized product management:** All supermarkets share common product prices and stock quantities.
-- **Category hierarchy:** Supports groups, categories, and subcategories.
-- **REST API architecture:** Frontend and backend communicate through Django REST Framework APIs.
-- **Authentication:** Protected customer operations use JWT authentication.
-- **Order management:** Orders store product and pricing snapshots for reliable order records.
-
-## 🔮 Future Enhancements
-
-- Online payment gateway integration.
-- Real-time order tracking.
-- SMS OTP integration.
-- Product reviews and ratings.
-- Wishlist functionality.
-- Advanced product search and filtering.
-- Admin dashboard and sales analytics.
-- Delivery management system.
-
-## 👩‍💻 Development
-
-SuperMart is being developed as a full-stack supermarket e-commerce solution, with a focus on responsive design, reusable components, API integration, centralized inventory management, and scalable backend architecture.
-
-## 📄 License
-
-This project is developed as a supermarket e-commerce demonstration platform.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
